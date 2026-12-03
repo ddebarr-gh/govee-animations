@@ -6,3 +6,7 @@ A few interesting discoveries:
 - By changing those 10 pixels to yellow whenever they would otherwise be illuminated, the star can be made yellow without a separate star control in the DIY editor.
 
 A GIF can be imported directly into the Govee Home app using the GIF option in the DIY editor.
+
+The following high-resolution preview shows how the animation maps onto the cone tree and star, with strand 10 facing the rear:
+
+![Govee H6840 animation preview](govee_h6840_progressive_yellow_star_scroll_down_preview.gif)
