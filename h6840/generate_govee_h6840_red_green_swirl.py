@@ -67,11 +67,11 @@ for f in range(FRAMES):
     frames.append(img)
 
 frames[0].save(
-    "govee_h6840_18x17_swirl.gif",
+    "govee_h6840_red_green_swirl.gif",
     save_all=True,
     append_images=frames[1:],
     duration=DURATION_MS,
     loop=0,
     disposal=2,
 )
-print("Saved govee_h6840_18x17_swirl.gif")
+print("Saved govee_h6840_red_green_swirl.gif")
